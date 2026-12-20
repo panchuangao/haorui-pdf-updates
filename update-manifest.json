@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "product": "豪瑞·双层PDF专家",
+  "channel": "stable",
+  "latest_stable": null,
+  "published_at": null,
+  "components": [],
+  "previous_stable": null,
+  "release_notes": null,
+  "security_update": false,
+  "rollback_supported": false,
+  "signing": {
+    "scheme": null,
+    "key_id": null,
+    "signature_url": null
+  }
+}
